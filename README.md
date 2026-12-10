@@ -1,83 +1,145 @@
-### <h1 align="center"> Bem-vindo(a) ao meu perfil 😁👋
 
-<h1 align="center">About <a href="https://github.com/LuccasPoontes" target="_blank">Luccas Pontes</a> 💻</h1>
+<h1 align="center">Bem-vindo(a) ao meu perfil! 😁👋</h1>
 
-- 🔭 Atualmente, sou Analista de Planejamento e Sistemas, focado no gerenciamento de bancos de dados, análise de dados e otimização de processos. <br>
-- 🌱 Estudando Data Warehouse e Python. <br>
-- 🎓 Gradudo em Análise e Desenvolvimento de Sistemas (ADS) 2025. <br>
-- 😄 Acredito que todos os desafios são possíveis de serem realizados! <br>
-- 📊 <a href="https://github.com/LuccasPoontes/CERTIFICADOS" target="_blank"> Certificados</a>
-
-## Meus Projetos
-
-Aqui estão os projetos em que trabalhei e obtive desenvolvimento:
-
-- [Calculadora de IMC](https://luccaspoontes.github.io/3.IMC_JS_HTML_CSS/) - Este projeto é uma aplicação web simples que calcula o Índice de Massa Corporal (IMC) de um usuário com base na sua altura e peso. A aplicação fornece uma classificação de acordo com o valor do IMC calculado e está hospedada no GitHub Pages.
-
-## Banco de Dados:
-<div style="display: inline_block">
-    <img align="center" alt="SQL" height="50" width="50" src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg">
-    <img align="center" alt="Integração via ODBC" height="50" width="50" src="https://www.opc-router.de/wp-content/uploads/2018/03/icon_odbc_Database_128.png">
-    <img align="center" alt="MySQL" height="50" width="50" src="https://www.vectorlogo.zone/logos/mysql/mysql-official.svg">
-    <img align="center" alt="Postgresql" height="40" width="40" src="https://user-images.githubusercontent.com/24623425/36042969-f87531d4-0d8a-11e8-9dee-e87ab8c6a9e3.png">
-    <img align="center" alt="PowerBI" height="50" width="50" src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white">
-</div>
-
-## Ambientes de Desenvolvimento (IDE):
-<div style="display: inline_block">
-    <img align="center" alt="VS-Code" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="VBA-Macro" height="40" width="40" src="https://cdn3.iconfinder.com/data/icons/flat-design-spreadsheet-set-5/24/macros-vba-512.png">
-</div>
-
-## Sistemas Operacionais e Outras Tecnologias:
-<div style="display: inline_block">
-    <img align="center" alt="Windows" height="50" width="50" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
-    <img align="center" alt="Linux" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-    <img align="center" alt="HTML" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="Github" height="50" width="50" src="https://www.vectorlogo.zone/logos/github/github-icon.svg">
-    <img align="center" alt="Git" height="50" width="70" src="https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white">
-    <img align="center" alt="ChatGpt" height="50" width="70" src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white">
-</div>
+<h2 align="center">
+  Sobre <a href="https://github.com/LuccasPoontes">Luccas Pontes</a> 💻
+</h2>
 
 <p align="center">
-<img src="https://camo.githubusercontent.com/82291b0fe831bfc6781e07fc5090cbd0a8b912bb8b8d4fec0696c881834f81ac/68747470733a2f2f70726f626f742e6d656469612f394575424971676170492e676966" width="450" height="1">
+  Analista de Planejamento e Sistemas | Banco de Dados | Análise de Dados | Automação
 </p>
-<div>
-  <img align="left" width="47%" src="https://github-readme-stats.vercel.app/api?username=LuccasPoontes&show_icons=true&theme=tokyonight&count_private=true"/>
-  <img align="left" width="47%" src="https://github-readme-stats.vercel.app/api/top-langs?username=LuccasPoontes&show_icons=true&locale=en&layout=compact&langs_count=6&theme=tokyonight" alt="LuccasPoontes" />
-</div>
- 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
-### Conecte-se comigo nessa jornada!
- 
-<div>
-  <a href="mailto:luccasxx13@outlook.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?logo=microsoft-outlook&logoColor=white&style=for-the-badge"></a>
-  <a href="https://instagram.com/error13luccas" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="mailto:luccaspontes14@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/luccas-pontes-faustino-50300b13a/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+---
+
+## 👨‍💻 Sobre mim
+
+- 🔭 Atualmente, sou Analista de Planejamento e Sistemas, com foco no gerenciamento de bancos de dados, análise de dados e otimização de processos.
+- 🌱 Aprimorando meus conhecimentos em Data Warehouse e Python.
+- 🎓 Graduado em Análise e Desenvolvimento de Sistemas (ADS) - 2025.
+- 🚀 Entusiasta de tecnologia, automação e inteligência de dados.
+- 😄 Acredito que todo desafio é uma oportunidade de aprendizado.
+- 📊 [Meus certificados](https://github.com/LuccasPoontes/CERTIFICADOS)
+
+---
+
+## 🚀 Meus projetos
+
+### Calculadora de IMC
+
+Aplicação web desenvolvida para calcular o Índice de Massa Corporal (IMC) de um usuário com base em sua altura e peso, apresentando a classificação correspondente ao resultado.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Acessar projeto](https://luccaspoontes.github.io/3.IMC_JS_HTML_CSS/)
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### 🗄️ Banco de Dados e Integrações
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/ODBC-00599C?style=for-the-badge" alt="ODBC"/>
+  <img src="https://img.shields.io/badge/Data_Warehouse-374151?style=for-the-badge" alt="Data Warehouse"/>
+</p>
+
+### 📊 Análise de Dados e Business Intelligence
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+</p>
+
+### 💻 Linguagens de Programação
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge" alt="VBA"/>
+</p>
+
+### ⚙️ Automação e Desenvolvimento
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"/>
+</p>
+
+### 🔧 Ferramentas de Desenvolvimento
+
+<p align="left">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge" alt="SSMS"/>
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT"/>
+</p>
+
+### 🖥️ Sistemas Operacionais
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge" alt="Windows Server"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
+---
+
+## 📈 Estatísticas do GitHub
+
+<div align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LuccasPoontes&theme=tokyonight" alt="Estatísticas do GitHub"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LuccasPoontes&theme=tokyonight" alt="Linguagens por repositório"/>
 </div>
 
 <div align="center">
-<br><p align="centre"><b>Você é meu visitante nº</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{LuccasPoontes}/count.svg" /></p> 
-<br>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuccasPoontes&theme=tokyonight" alt="Histórico de contribuições"/>
 </div>
 
-![Snake animation](https://github.com/LuccasPoontes/SnakeLuccasPoontes/blob/main/contribution-grid-snake.svg)
+---
 
+## 🐍 Minhas contribuições
 
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/LuccasPoontes/SnakeLuccasPoontes/main/contribution-grid-snake.svg" alt="Snake Animation"/>
+</div>
 
+---
 
- 
+## 🤝 Conecte-se comigo nessa jornada!
+
+<div align="center">
+  <a href="mailto:luccasxx13@outlook.com">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge" alt="Outlook"/>
+  </a>
+  <a href="mailto:luccaspontes14@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/luccas-pontes-faustino-50300b13a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/error13luccas">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <p><b>Visualizações do perfil</b></p>
+  <img src="https://komarev.com/ghpvc/?username=LuccasPoontes&color=0078D4&style=for-the-badge&label=VISUALIZACOES" alt="Visualizações do perfil"/>
+</div>
+
+<p align="center">
+  Obrigado pela visita! 🚀
+</p>
